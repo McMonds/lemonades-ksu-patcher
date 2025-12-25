@@ -1,0 +1,14 @@
+# Temporary build files
+work/
+
+# Input files (user-specific)
+input/boot.img
+input/Image
+input/artifacts/
+
+# Output files
+output/patched-boot.img
+
+# Downloaded tools
+tools/Magisk-*.apk
+tools/*.tar.gz
